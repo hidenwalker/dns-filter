@@ -127,6 +127,7 @@
 
 ! [Webtoon / Series / Novel]
 @@||comic-dn.pstatic.net^$important
+@@||series-dn.pstatic.net^$important
 @@||comicthumb-phinf.pstatic.net^$important
 @@||image-comic.pstatic.net^$important
 @@||novel-phinf.pstatic.net^$important
